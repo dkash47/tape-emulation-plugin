@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio Version 17
+
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tape emulation plugin - Standalone Plugin", "tape emulation plugin_StandalonePlugin.vcxproj", "{04FFC760-E978-4594-06F8-106C65D38C8E}"
+	ProjectSection(ProjectDependencies) = postProject
+		{E0761F26-934A-FCA1-DC7C-97B1D1E53525} = {E0761F26-934A-FCA1-DC7C-97B1D1E53525}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tape emulation plugin - VST3", "tape emulation plugin_VST3.vcxproj", "{2E5F94BB-5AA9-E9C4-E6DB-0153FFB4B812}"
+	ProjectSection(ProjectDependencies) = postProject
+		{E0761F26-934A-FCA1-DC7C-97B1D1E53525} = {E0761F26-934A-FCA1-DC7C-97B1D1E53525}
+		{6C3AEA3F-6BF8-FAD3-2086-7118015EF51D} = {6C3AEA3F-6BF8-FAD3-2086-7118015EF51D}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tape emulation plugin - Shared Code", "tape emulation plugin_SharedCode.vcxproj", "{E0761F26-934A-FCA1-DC7C-97B1D1E53525}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tape emulation plugin - VST3 Manifest Helper", "tape emulation plugin_VST3ManifestHelper.vcxproj", "{6C3AEA3F-6BF8-FAD3-2086-7118015EF51D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2E5F94BB-5AA9-E9C4-E6DB-0153FFB4B812}.Debug|x64.ActiveCfg = Debug|x64
+		{2E5F94BB-5AA9-E9C4-E6DB-0153FFB4B812}.Debug|x64.Build.0 = Debug|x64
+		{2E5F94BB-5AA9-E9C4-E6DB-0153FFB4B812}.Release|x64.ActiveCfg = Release|x64
+		{2E5F94BB-5AA9-E9C4-E6DB-0153FFB4B812}.Release|x64.Build.0 = Release|x64
+		{04FFC760-E978-4594-06F8-106C65D38C8E}.Debug|x64.ActiveCfg = Debug|x64
+		{04FFC760-E978-4594-06F8-106C65D38C8E}.Debug|x64.Build.0 = Debug|x64
+		{04FFC760-E978-4594-06F8-106C65D38C8E}.Release|x64.ActiveCfg = Release|x64
+		{04FFC760-E978-4594-06F8-106C65D38C8E}.Release|x64.Build.0 = Release|x64
+		{E0761F26-934A-FCA1-DC7C-97B1D1E53525}.Debug|x64.ActiveCfg = Debug|x64
+		{E0761F26-934A-FCA1-DC7C-97B1D1E53525}.Debug|x64.Build.0 = Debug|x64
+		{E0761F26-934A-FCA1-DC7C-97B1D1E53525}.Release|x64.ActiveCfg = Release|x64
+		{E0761F26-934A-FCA1-DC7C-97B1D1E53525}.Release|x64.Build.0 = Release|x64
+		{6C3AEA3F-6BF8-FAD3-2086-7118015EF51D}.Debug|x64.ActiveCfg = Debug|x64
+		{6C3AEA3F-6BF8-FAD3-2086-7118015EF51D}.Debug|x64.Build.0 = Debug|x64
+		{6C3AEA3F-6BF8-FAD3-2086-7118015EF51D}.Release|x64.ActiveCfg = Release|x64
+		{6C3AEA3F-6BF8-FAD3-2086-7118015EF51D}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
